@@ -6,7 +6,7 @@ const pillars = [
   {
     icon: Zap,
     title: "Performance-First",
-    desc: "Optimized 8+ high-traffic MongoDB aggregation pipelines and added Redis caching for 15+ read APIs in production.",
+    desc: "Cut query time by ~60% on 8+ high-traffic MongoDB pipelines and MongoDB reads by ~40% with Redis caching on 15+ APIs.",
     color: "text-indigo-400",
     bg: "from-indigo-500/15 to-indigo-500/5 border-indigo-500/20",
   },
@@ -27,7 +27,7 @@ const pillars = [
   {
     icon: TrendingUp,
     title: "Full Ownership",
-    desc: "Owned 10+ features end-to-end (schema, REST APIs, React UI) plus 4 third-party API integrations.",
+    desc: "Built and shipped 10+ features end-to-end (schema, REST APIs, React + Redux UI) plus 4 third-party API integrations.",
     color: "text-amber-400",
     bg: "from-amber-500/15 to-amber-500/5 border-amber-500/20",
   },

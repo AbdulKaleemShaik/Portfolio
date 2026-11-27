@@ -7,8 +7,8 @@ import { personalInfo, stats } from "@/lib/data";
 const roles = [
   "Software Engineer",
   "Backend Engineer",
+  "MERN Stack Developer",
   "Node.js Developer",
-  "Java Developer",
   "Full Stack Engineer",
 ];
 
@@ -151,10 +151,10 @@ export default function HeroSection() {
             I build backend systems that <strong className="text-slate-200">stay correct under load</strong>:
             fast <strong className="text-slate-200">REST APIs</strong>, <strong className="text-slate-200">Redis caching</strong>,
             secure <strong className="text-slate-200">JWT auth</strong>, and concurrency-safe bookings and checkouts,
-            with <strong className="text-slate-200">Java (Spring Boot)</strong>, <strong className="text-slate-200">Node.js</strong> and React.
+            with the <strong className="text-slate-200">MERN stack</strong> (MongoDB, Express, <strong className="text-slate-200">React</strong>, <strong className="text-slate-200">Node.js</strong>).
           </p>
           <p className="text-sm text-slate-500 max-w-2xl leading-relaxed mb-10">
-            Hyderabad, India · 1.8 years at Appitsimple (B2B SaaS) · Promoted from intern in 6 months · Oracle Certified Java ·
+            Hyderabad, India · Nearly 2 years at Appitsimple (SaaS) · Promoted from intern in 6 months · Oracle Certified (Java) ·
             Open to Backend / Full-Stack roles · Immediate joiner
           </p>
 

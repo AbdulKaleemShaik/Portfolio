@@ -12,15 +12,15 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "Abdul Kaleem Shaik | Software Engineer",
   description:
-    "Software Engineer with 1.8 years of experience building scalable backend systems using Java, Spring Boot, Node.js, and React. Specializing in REST APIs, Redis caching, and cloud deployments.",
+    "Software Engineer with nearly 2 years of experience building scalable REST APIs and full-stack features with the MERN stack (MongoDB, Express.js, React.js, Node.js). Specializing in Redis caching, JWT/RBAC security, microservices and AWS.",
   keywords: [
     "Abdul Kaleem Shaik",
     "Software Engineer",
     "Backend Developer",
+    "MERN Stack Developer",
     "Node.js",
-    "Java",
-    "Spring Boot",
     "React",
+    "Redux",
     "Full Stack",
     "MongoDB",
     "Redis",

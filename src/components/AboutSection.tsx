@@ -58,7 +58,7 @@ export default function AboutSection() {
                 I enjoy the hard parts of backend work: making slow queries fast with the right indexes,
                 caching with Redis, securing APIs with JWT and RBAC, and keeping data correct when many users
                 act at once. In my own projects I&apos;ve built a queue-based notification engine, a multi-tenant
-                booking platform with Stripe payments, and a Spring Boot marketplace with concurrency-safe checkout.
+                booking platform with Redis-locked slot booking, and a Spring Boot marketplace with concurrency-safe checkout.
               </p>
 
               {/* Social links */}

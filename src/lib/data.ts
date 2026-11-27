@@ -9,22 +9,22 @@ export const personalInfo = {
   leetcode: "https://leetcode.com/u/AbdulKaleemShaik/",
   avatarUrl: "https://avatars.githubusercontent.com/u/131956728?v=4",
   summary:
-    "Full-Stack Software Engineer with 1.8 years of experience building scalable backend systems and REST APIs using Java (Spring Boot), Node.js and React. Experienced with MySQL, MongoDB, Redis caching, JWT-based security, microservices and Docker-based CI/CD. Promoted from intern in 6 months and received the Shining Star Award twice.",
+    "Software Engineer with nearly 2 years of experience building scalable REST APIs and full-stack features for SaaS products using the MERN stack (MongoDB, Express.js, React.js, Node.js) with Redux and Hooks. Experienced with Redis caching, JWT and RBAC security, multi-tenant architecture, microservices, AWS Lambda and Docker-based CI/CD. Promoted from intern to Software Engineer within 6 months and received the Shining Star Award twice; strong foundation in data structures and algorithms.",
 };
 
 export const stats = [
-  { label: "Years Experience", value: "1.8" },
+  { label: "Years Experience", value: "~2" },
   { label: "Features Shipped", value: "10+" },
   { label: "Shining Star Awards", value: "2×" },
   { label: "LeetCode Problems", value: "795+" },
 ];
 
 export const skills = {
-  Languages: ["Java (Oracle Certified)", "JavaScript (Node.js)", "SQL"],
-  Backend: ["Spring Boot", "Spring Security", "Node.js", "Express.js", "REST APIs", "Microservices", "JWT"],
-  Frontend: ["React.js", "HTML5", "CSS3"],
-  Databases: ["MySQL", "MongoDB", "Redis"],
-  "Cloud & DevOps": ["AWS", "Docker", "Kubernetes", "GitHub Actions", "CI/CD", "Git", "Linux"],
+  Languages: ["JavaScript (ES6+)", "TypeScript", "SQL", "Java"],
+  Backend: ["Node.js", "Express.js", "REST APIs", "Microservices", "Message Queues (BullMQ)", "JWT", "WebSockets", "Spring Boot"],
+  Frontend: ["React.js", "Redux", "React Hooks", "HTML5", "CSS3"],
+  Databases: ["MongoDB", "Redis", "MySQL"],
+  "Cloud & DevOps": ["AWS (Lambda)", "Docker", "Kubernetes", "CI/CD (GitHub Actions)", "Git", "Linux"],
   Core: ["Data Structures & Algorithms", "OOP", "SOLID Principles"],
 };
 
@@ -39,7 +39,7 @@ export const projects = [
       "4-service architecture (API, BullMQ worker, WebSocket server, dashboard) that decouples ingestion from delivery",
       "Protocol Buffers over Redis Pub/Sub, letting WebSocket servers scale horizontally with no shared state",
       "3 delivery channels (in-app, email, signed webhooks) with retries, a dead-letter queue and idempotency",
-      "Per-tenant Redis sliding-window rate limiter, JWT rotation, Prometheus metrics and Swagger docs",
+      "Per-tenant Redis sliding-window rate limiter, refresh-token rotation, Prometheus metrics and Swagger docs",
     ],
     github: "https://github.com/AbdulKaleemShaik/notifyflow",
     live: null,
@@ -51,13 +51,13 @@ export const projects = [
     id: 1,
     title: "BookFlow: Multi-Tenant SaaS Booking Platform",
     description:
-      "Multi-tenant booking platform with strict tenantId isolation, hierarchical 5-role RBAC, Stripe payments, a coupon engine, and Redis locking that makes simultaneous bookings safe.",
-    techStack: ["Node.js", "Express", "React", "MongoDB", "Redis", "Stripe", "Docker", "Kubernetes"],
+      "Multi-tenant booking platform with strict tenant-level data isolation, hierarchical RBAC across 6 roles, slot availability with a waitlist, atomic coupon redemption, and Redis locking that makes simultaneous bookings safe.",
+    techStack: ["Node.js", "Express", "React", "MongoDB", "Redis", "Docker", "Kubernetes", "GitHub Actions"],
     highlights: [
-      "Redis distributed lock (SET NX + Lua release) prevents double-booking under concurrent requests",
-      "Strict tenantId data isolation and RBAC across 5 roles",
-      "Stripe payments with idempotent webhooks; rate-limited auth and Helmet headers",
-      "Redis cache-aside caching for services and slots, invalidated on every booking or schedule change",
+      "Strict tenant-level data isolation and hierarchical RBAC across 6 roles",
+      "Redis distributed lock (SET NX + Lua release) prevents double-booking; atomic coupon redemption",
+      "Redis cache-aside caching with TTLs for service and slot lookups, invalidated on every booking or schedule change",
+      "Slot availability logic (staff schedules minus absences, breaks and existing bookings) with a waitlist for fully booked slots",
     ],
     github: "https://github.com/AbdulKaleemShaik/bookflow-saas-booking",
     live: null,
@@ -72,10 +72,10 @@ export const projects = [
       "Farmer-to-consumer marketplace with catalogue, cart, checkout and order fulfilment. Spring Boot 3 REST API secured with Spring Security + JWT, MySQL with Flyway migrations, and a React frontend.",
     techStack: ["Java", "Spring Boot", "Spring Security", "JWT", "MySQL", "Flyway", "Docker", "React"],
     highlights: [
-      "Row locks + optimistic locking stop overselling under concurrent checkouts; fixed a MySQL deadlock",
+      "Row locks + optimistic locking eliminate overselling under concurrent checkouts (5 concurrent buyers, exactly 1 order); fixed a MySQL deadlock",
       "Layered Spring Boot REST API with Spring Security JWT auth, role-based access and account lockout",
-      "Centralized error handling with @RestControllerAdvice, returning HTTP 409 on lock conflicts",
-      "Flyway schema migrations, Docker and automated builds in CI",
+      "Centralized error handling with @RestControllerAdvice, returning consistent JSON errors and HTTP 409 on lock conflicts",
+      "MySQL schema versioned with Flyway migrations; containerized with Docker and automated builds in CI",
     ],
     github: "https://github.com/AbdulKaleemShaik/AgriConnect",
     live: null,
@@ -156,20 +156,21 @@ export const projects = [
 
 export const experience = [
   {
-    company: "Appitsimple",
+    company: "Appitsimple Infotek Pvt. Ltd.",
     location: "Ahmedabad, India",
     roles: [
       {
         title: "Software Engineer",
-        tech: "Node.js · Express · MongoDB · MySQL · Redis · React.js · AWS",
+        tech: "Node.js · Express · MongoDB · Redis · React.js · Redux · AWS",
         period: "Jan 2025 – Oct 2026",
         achievements: [
-          "Owned 10+ features end-to-end for a B2B SaaS platform: MongoDB schema design, REST APIs in Node.js/Express and React UI, shipped in Agile sprints with product and QA teams.",
-          "Optimized 8+ high-traffic MongoDB aggregation pipelines by redesigning them with compound indexes and projections, eliminating full-collection scans (verified via explain()).",
-          "Introduced Redis caching for sessions and 15+ high-frequency read APIs, cutting repeated MongoDB round-trips and letting the team defer a planned database upgrade.",
+          "Built and shipped 10+ features end-to-end for a SaaS platform: MongoDB schema design, REST APIs in Node.js/Express and React UI with Redux and React Hooks, collaborating with product managers and QA in Agile/Scrum sprints and presenting features in sprint reviews.",
+          "Optimized 8+ high-traffic MongoDB aggregation pipelines with compound indexes and projections, eliminating full-collection scans and cutting query time by ~60% (verified via explain()).",
+          "Introduced Redis caching for sessions and 15+ high-frequency read APIs, reducing MongoDB reads on those APIs by ~40% and letting the team defer a planned database upgrade.",
           "Designed JWT auth with refresh-token rotation, Redis-backed token blacklisting and granular RBAC, closing privilege-escalation gaps across 3 production apps.",
-          "Built an AWS Lambda job to auto-purge stale MongoDB records, fixing unbounded data growth; removed N+1 query patterns on 10+ MySQL and MongoDB endpoints with composite indexes.",
-          "Developed 4 third-party API integrations to sync data reliably between external platforms and the product; debugged production issues, reviewed pull requests and supported releases.",
+          "Automated an AWS Lambda job to purge stale MongoDB records, fixing unbounded data growth in production collections.",
+          "Removed N+1 query patterns on 10+ MongoDB endpoints by batching lookups into single queries and adding compound indexes, cutting their response times by ~50%.",
+          "Developed 4 third-party API integrations to sync data between external platforms and the product, and documented the APIs for the team; unit-tested features against QA test cases, debugged production issues, reviewed teammates' pull requests and supported releases.",
           "Started as an intern, promoted to full-time in 6 months, and received the Shining Star Award twice.",
         ],
       },
